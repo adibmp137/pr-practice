@@ -1,4 +1,4 @@
 # pr-practice
 Editing for PR
 
-Maintainer: Adib
+Owner: Adib
