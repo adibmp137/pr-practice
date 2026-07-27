@@ -1,4 +1,4 @@
 # pr-practice
 Editing for PR
 
-Owner: Charlie
+Owner: Bob, Alice, and Charlie
